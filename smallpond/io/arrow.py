@@ -328,6 +328,7 @@ def dump_to_parquet_files(
             os.path.join(output_dir, f"{filename}-0.parquet"),
             compression=compression,
             row_group_size=row_group_size,
+            filesystem=filesystem,
         )
         return True
 
